@@ -1,0 +1,2033 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x53C7993153C79931",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../super_scalar.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2020.2"
+    },
+    "design_tree": {
+      "riscv_alu_0": "",
+      "riscv_alu_1": "",
+      "riscv_alu_2": "",
+      "riscv_alu_3": "",
+      "rs_0": "",
+      "arch_reg_0": "",
+      "read_reg_1": "",
+      "read_reg_2": "",
+      "read_reg_3": "",
+      "read_reg_4": "",
+      "writeback_rename_0": "",
+      "writeback_rename_1": "",
+      "writeback_rename_2": "",
+      "writeback_rename_3": "",
+      "program_file_0": "",
+      "fetch_0": "",
+      "rename_reg_0": "",
+      "rob_0": ""
+    },
+    "ports": {
+      "clk_i_0": {
+        "direction": "I"
+      },
+      "rst_i_0": {
+        "direction": "I"
+      },
+      "stall_i_0": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "riscv_alu_0": {
+        "vlnv": "xilinx.com:module_ref:riscv_alu:1.0",
+        "xci_name": "design_1_riscv_alu_0_0",
+        "xci_path": "ip/design_1_riscv_alu_0_0/design_1_riscv_alu_0_0.xci",
+        "inst_hier_path": "riscv_alu_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "riscv_alu",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_op_i": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "alu_a_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "alu_b_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "alu_p_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "riscv_alu_1": {
+        "vlnv": "xilinx.com:module_ref:riscv_alu:1.0",
+        "xci_name": "design_1_riscv_alu_0_1",
+        "xci_path": "ip/design_1_riscv_alu_0_1/design_1_riscv_alu_0_1.xci",
+        "inst_hier_path": "riscv_alu_1",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "riscv_alu",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_op_i": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "alu_a_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "alu_b_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "alu_p_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "riscv_alu_2": {
+        "vlnv": "xilinx.com:module_ref:riscv_alu:1.0",
+        "xci_name": "design_1_riscv_alu_1_0",
+        "xci_path": "ip/design_1_riscv_alu_1_0/design_1_riscv_alu_1_0.xci",
+        "inst_hier_path": "riscv_alu_2",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "riscv_alu",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_op_i": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "alu_a_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "alu_b_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "alu_p_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "riscv_alu_3": {
+        "vlnv": "xilinx.com:module_ref:riscv_alu:1.0",
+        "xci_name": "design_1_riscv_alu_2_0",
+        "xci_path": "ip/design_1_riscv_alu_2_0/design_1_riscv_alu_2_0.xci",
+        "inst_hier_path": "riscv_alu_3",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "riscv_alu",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_op_i": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "alu_a_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "alu_b_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "alu_p_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "rs_0": {
+        "vlnv": "xilinx.com:module_ref:rs:1.0",
+        "xci_name": "design_1_rs_0_0",
+        "xci_path": "ip/design_1_rs_0_0/design_1_rs_0_0.xci",
+        "inst_hier_path": "rs_0",
+        "reference_info": {
+          "ref_type": "unknown",
+          "ref_name": "rs",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr1_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "instr2_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "instr3_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "instr4_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "executed_id1": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id2": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id3": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id4": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "instr1_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr2_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr3_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr4_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          }
+        }
+      },
+      "arch_reg_0": {
+        "vlnv": "xilinx.com:module_ref:arch_reg:1.0",
+        "xci_name": "design_1_arch_reg_0_0",
+        "xci_path": "ip/design_1_arch_reg_0_0/design_1_arch_reg_0_0.xci",
+        "inst_hier_path": "arch_reg_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "arch_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "i1_idx1_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i1_idx2_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i2_idx1_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i2_idx2_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i3_idx1_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i3_idx2_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i4_idx1_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i4_idx2_r": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i1_idx_w": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i2_idx_w": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i3_idx_w": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i4_idx_w": {
+            "direction": "I",
+            "left": "4",
+            "right": "0"
+          },
+          "i1_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i1_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i1_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "read_reg_1": {
+        "vlnv": "xilinx.com:module_ref:read_reg:1.0",
+        "xci_name": "design_1_read_reg_1_0",
+        "xci_path": "ip/design_1_read_reg_1_0/design_1_read_reg_1_0.xci",
+        "inst_hier_path": "read_reg_1",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "read_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "read_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_idx1": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "read_idx2": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "readarch_idx1": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "readarch_idx2": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "exec_operand1_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operand2_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operation_o": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "read_reg_2": {
+        "vlnv": "xilinx.com:module_ref:read_reg:1.0",
+        "xci_name": "design_1_read_reg_2_0",
+        "xci_path": "ip/design_1_read_reg_2_0/design_1_read_reg_2_0.xci",
+        "inst_hier_path": "read_reg_2",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "read_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "read_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_idx1": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "read_idx2": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "readarch_idx1": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "readarch_idx2": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "exec_operand1_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operand2_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operation_o": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "read_reg_3": {
+        "vlnv": "xilinx.com:module_ref:read_reg:1.0",
+        "xci_name": "design_1_read_reg_3_0",
+        "xci_path": "ip/design_1_read_reg_3_0/design_1_read_reg_3_0.xci",
+        "inst_hier_path": "read_reg_3",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "read_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "read_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_idx1": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "read_idx2": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "readarch_idx1": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "readarch_idx2": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "exec_operand1_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operand2_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operation_o": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "read_reg_4": {
+        "vlnv": "xilinx.com:module_ref:read_reg:1.0",
+        "xci_name": "design_1_read_reg_4_0",
+        "xci_path": "ip/design_1_read_reg_4_0/design_1_read_reg_4_0.xci",
+        "inst_hier_path": "read_reg_4",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "read_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr_i": {
+            "direction": "I",
+            "left": "56",
+            "right": "0"
+          },
+          "read_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "readarch_operand2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "read_idx1": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "read_idx2": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "readarch_idx1": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "readarch_idx2": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "exec_operand1_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operand2_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_operation_o": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "exec_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "writeback_rename_0": {
+        "vlnv": "xilinx.com:module_ref:writeback_rename:1.0",
+        "xci_name": "design_1_writeback_rename_0_0",
+        "xci_path": "ip/design_1_writeback_rename_0_0/design_1_writeback_rename_0_0.xci",
+        "inst_hier_path": "writeback_rename_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "writeback_rename",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_result": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "rename_write_data_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "rename_write_idx_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "writeback_rename_1": {
+        "vlnv": "xilinx.com:module_ref:writeback_rename:1.0",
+        "xci_name": "design_1_writeback_rename_0_1",
+        "xci_path": "ip/design_1_writeback_rename_0_1/design_1_writeback_rename_0_1.xci",
+        "inst_hier_path": "writeback_rename_1",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "writeback_rename",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_result": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "rename_write_data_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "rename_write_idx_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "writeback_rename_2": {
+        "vlnv": "xilinx.com:module_ref:writeback_rename:1.0",
+        "xci_name": "design_1_writeback_rename_1_0",
+        "xci_path": "ip/design_1_writeback_rename_1_0/design_1_writeback_rename_1_0.xci",
+        "inst_hier_path": "writeback_rename_2",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "writeback_rename",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_result": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "rename_write_data_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "rename_write_idx_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "writeback_rename_3": {
+        "vlnv": "xilinx.com:module_ref:writeback_rename:1.0",
+        "xci_name": "design_1_writeback_rename_3_0",
+        "xci_path": "ip/design_1_writeback_rename_3_0/design_1_writeback_rename_3_0.xci",
+        "inst_hier_path": "writeback_rename_3",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "writeback_rename",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "alu_result": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "exec_id_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "rename_write_data_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "rename_write_idx_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          }
+        }
+      },
+      "program_file_0": {
+        "vlnv": "xilinx.com:module_ref:program_file:1.0",
+        "xci_name": "design_1_program_file_0_0",
+        "xci_path": "ip/design_1_program_file_0_0/design_1_program_file_0_0.xci",
+        "inst_hier_path": "program_file_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "program_file",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr1_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "instr2_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "instr3_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "instr4_o": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "fetch_0": {
+        "vlnv": "xilinx.com:module_ref:fetch:1.0",
+        "xci_name": "design_1_fetch_0_0",
+        "xci_path": "ip/design_1_fetch_0_0/design_1_fetch_0_0.xci",
+        "inst_hier_path": "fetch_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "fetch",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "instr1_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "instr2_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "instr3_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "instr4_i": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "dispatch_instr1": {
+            "direction": "O",
+            "left": "12",
+            "right": "0"
+          },
+          "dispatch_instr2": {
+            "direction": "O",
+            "left": "12",
+            "right": "0"
+          },
+          "dispatch_instr3": {
+            "direction": "O",
+            "left": "12",
+            "right": "0"
+          },
+          "dispatch_instr4": {
+            "direction": "O",
+            "left": "12",
+            "right": "0"
+          },
+          "instr1_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr2_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr3_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          },
+          "instr4_o": {
+            "direction": "O",
+            "left": "56",
+            "right": "0"
+          }
+        }
+      },
+      "rename_reg_0": {
+        "vlnv": "xilinx.com:module_ref:rename_reg:1.0",
+        "xci_name": "design_1_rename_reg_0_0",
+        "xci_path": "ip/design_1_rename_reg_0_0/design_1_rename_reg_0_0.xci",
+        "inst_hier_path": "rename_reg_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "rename_reg",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall_i": {
+            "direction": "I"
+          },
+          "i1_idx1_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i1_idx2_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i2_idx1_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i2_idx2_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i3_idx1_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i3_idx2_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i4_idx1_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i4_idx2_r": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i1_idx_w": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i2_idx_w": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i3_idx_w": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i4_idx_w": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "i1_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_data_w": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "i1_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i1_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i2_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i3_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_idx1_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "i4_idx2_ro": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      },
+      "rob_0": {
+        "vlnv": "xilinx.com:module_ref:rob:1.0",
+        "xci_name": "design_1_rob_0_0",
+        "xci_path": "ip/design_1_rob_0_0/design_1_rob_0_0.xci",
+        "inst_hier_path": "rob_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "rob",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I"
+          },
+          "rst_i": {
+            "direction": "I"
+          },
+          "stall": {
+            "direction": "I"
+          },
+          "executed_id1": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id2": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id3": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "executed_id4": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "wb_data1": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_data2": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_data3": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_data4": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "arch_destination1": {
+            "direction": "I",
+            "left": "12",
+            "right": "0"
+          },
+          "arch_destination2": {
+            "direction": "I",
+            "left": "12",
+            "right": "0"
+          },
+          "arch_destination3": {
+            "direction": "I",
+            "left": "12",
+            "right": "0"
+          },
+          "arch_destination4": {
+            "direction": "I",
+            "left": "12",
+            "right": "0"
+          },
+          "wb_arch_idx1": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "wb_arch_idx2": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "wb_arch_idx3": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "wb_arch_idx4": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "wb_arch_data1": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_arch_data2": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_arch_data3": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "wb_arch_data4": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "nets": {
+      "fetch_0_instr1_o": {
+        "ports": [
+          "fetch_0/instr1_o",
+          "rs_0/instr1_i"
+        ]
+      },
+      "fetch_0_instr2_o": {
+        "ports": [
+          "fetch_0/instr2_o",
+          "rs_0/instr2_i"
+        ]
+      },
+      "fetch_0_instr3_o": {
+        "ports": [
+          "fetch_0/instr3_o",
+          "rs_0/instr3_i"
+        ]
+      },
+      "fetch_0_instr4_o": {
+        "ports": [
+          "fetch_0/instr4_o",
+          "rs_0/instr4_i"
+        ]
+      },
+      "rs_0_instr1_o": {
+        "ports": [
+          "rs_0/instr1_o",
+          "read_reg_4/instr_i"
+        ]
+      },
+      "rs_0_instr2_o": {
+        "ports": [
+          "rs_0/instr2_o",
+          "read_reg_1/instr_i"
+        ]
+      },
+      "rs_0_instr3_o": {
+        "ports": [
+          "rs_0/instr3_o",
+          "read_reg_2/instr_i"
+        ]
+      },
+      "rename_reg_0_i1_idx1_ro": {
+        "ports": [
+          "rename_reg_0/i1_idx1_ro",
+          "read_reg_4/read_operand1"
+        ]
+      },
+      "rename_reg_0_i1_idx2_ro": {
+        "ports": [
+          "rename_reg_0/i1_idx2_ro",
+          "read_reg_4/read_operand2"
+        ]
+      },
+      "rename_reg_0_i2_idx1_ro": {
+        "ports": [
+          "rename_reg_0/i2_idx1_ro",
+          "read_reg_1/read_operand1"
+        ]
+      },
+      "rename_reg_0_i2_idx2_ro": {
+        "ports": [
+          "rename_reg_0/i2_idx2_ro",
+          "read_reg_1/read_operand2"
+        ]
+      },
+      "rename_reg_0_i3_idx1_ro": {
+        "ports": [
+          "rename_reg_0/i3_idx1_ro",
+          "read_reg_2/read_operand1"
+        ]
+      },
+      "rename_reg_0_i3_idx2_ro": {
+        "ports": [
+          "rename_reg_0/i3_idx2_ro",
+          "read_reg_2/read_operand2"
+        ]
+      },
+      "rs_0_instr4_o": {
+        "ports": [
+          "rs_0/instr4_o",
+          "read_reg_3/instr_i"
+        ]
+      },
+      "rename_reg_0_i4_idx1_ro": {
+        "ports": [
+          "rename_reg_0/i4_idx1_ro",
+          "read_reg_3/read_operand1"
+        ]
+      },
+      "rename_reg_0_i4_idx2_ro": {
+        "ports": [
+          "rename_reg_0/i4_idx2_ro",
+          "read_reg_3/read_operand2"
+        ]
+      },
+      "arch_reg_0_i1_idx1_ro": {
+        "ports": [
+          "arch_reg_0/i1_idx1_ro",
+          "read_reg_4/readarch_operand1"
+        ]
+      },
+      "arch_reg_0_i1_idx2_ro": {
+        "ports": [
+          "arch_reg_0/i1_idx2_ro",
+          "read_reg_4/readarch_operand2"
+        ]
+      },
+      "arch_reg_0_i2_idx1_ro": {
+        "ports": [
+          "arch_reg_0/i2_idx1_ro",
+          "read_reg_1/readarch_operand1"
+        ]
+      },
+      "arch_reg_0_i2_idx2_ro": {
+        "ports": [
+          "arch_reg_0/i2_idx2_ro",
+          "read_reg_1/readarch_operand2"
+        ]
+      },
+      "arch_reg_0_i3_idx1_ro": {
+        "ports": [
+          "arch_reg_0/i3_idx1_ro",
+          "read_reg_2/readarch_operand1"
+        ]
+      },
+      "arch_reg_0_i3_idx2_ro": {
+        "ports": [
+          "arch_reg_0/i3_idx2_ro",
+          "read_reg_2/readarch_operand2"
+        ]
+      },
+      "arch_reg_0_i4_idx1_ro": {
+        "ports": [
+          "arch_reg_0/i4_idx1_ro",
+          "read_reg_3/readarch_operand1"
+        ]
+      },
+      "arch_reg_0_i4_idx2_ro": {
+        "ports": [
+          "arch_reg_0/i4_idx2_ro",
+          "read_reg_3/readarch_operand2"
+        ]
+      },
+      "read_reg_1_exec_operand1_o": {
+        "ports": [
+          "read_reg_1/exec_operand1_o",
+          "riscv_alu_1/alu_a_i"
+        ]
+      },
+      "read_reg_1_exec_operand2_o": {
+        "ports": [
+          "read_reg_1/exec_operand2_o",
+          "riscv_alu_1/alu_b_i"
+        ]
+      },
+      "read_reg_1_exec_operation_o": {
+        "ports": [
+          "read_reg_1/exec_operation_o",
+          "riscv_alu_1/alu_op_i"
+        ]
+      },
+      "read_reg_1_exec_id_o": {
+        "ports": [
+          "read_reg_1/exec_id_o",
+          "riscv_alu_1/exec_id_i"
+        ]
+      },
+      "read_reg_2_exec_id_o": {
+        "ports": [
+          "read_reg_2/exec_id_o",
+          "riscv_alu_2/exec_id_i"
+        ]
+      },
+      "read_reg_2_exec_operation_o": {
+        "ports": [
+          "read_reg_2/exec_operation_o",
+          "riscv_alu_2/alu_op_i"
+        ]
+      },
+      "read_reg_2_exec_operand1_o": {
+        "ports": [
+          "read_reg_2/exec_operand1_o",
+          "riscv_alu_2/alu_a_i"
+        ]
+      },
+      "read_reg_2_exec_operand2_o": {
+        "ports": [
+          "read_reg_2/exec_operand2_o",
+          "riscv_alu_2/alu_b_i"
+        ]
+      },
+      "read_reg_3_exec_id_o": {
+        "ports": [
+          "read_reg_3/exec_id_o",
+          "riscv_alu_3/exec_id_i"
+        ]
+      },
+      "read_reg_3_exec_operation_o": {
+        "ports": [
+          "read_reg_3/exec_operation_o",
+          "riscv_alu_3/alu_op_i"
+        ]
+      },
+      "read_reg_3_exec_operand1_o": {
+        "ports": [
+          "read_reg_3/exec_operand1_o",
+          "riscv_alu_3/alu_a_i"
+        ]
+      },
+      "read_reg_3_exec_operand2_o": {
+        "ports": [
+          "read_reg_3/exec_operand2_o",
+          "riscv_alu_3/alu_b_i"
+        ]
+      },
+      "riscv_alu_0_alu_p_o": {
+        "ports": [
+          "riscv_alu_0/alu_p_o",
+          "writeback_rename_0/alu_result"
+        ]
+      },
+      "riscv_alu_0_exec_id_o": {
+        "ports": [
+          "riscv_alu_0/exec_id_o",
+          "writeback_rename_0/exec_id_i"
+        ]
+      },
+      "writeback_rename_0_executed_id_o": {
+        "ports": [
+          "writeback_rename_0/executed_id_o",
+          "rs_0/executed_id1",
+          "rob_0/executed_id1"
+        ]
+      },
+      "writeback_rename_1_executed_id_o": {
+        "ports": [
+          "writeback_rename_1/executed_id_o",
+          "rs_0/executed_id2",
+          "rob_0/executed_id2"
+        ]
+      },
+      "riscv_alu_1_alu_p_o": {
+        "ports": [
+          "riscv_alu_1/alu_p_o",
+          "writeback_rename_1/alu_result"
+        ]
+      },
+      "riscv_alu_1_exec_id_o": {
+        "ports": [
+          "riscv_alu_1/exec_id_o",
+          "writeback_rename_1/exec_id_i"
+        ]
+      },
+      "riscv_alu_2_alu_p_o": {
+        "ports": [
+          "riscv_alu_2/alu_p_o",
+          "writeback_rename_2/alu_result"
+        ]
+      },
+      "riscv_alu_2_exec_id_o": {
+        "ports": [
+          "riscv_alu_2/exec_id_o",
+          "writeback_rename_2/exec_id_i"
+        ]
+      },
+      "writeback_rename_2_executed_id_o": {
+        "ports": [
+          "writeback_rename_2/executed_id_o",
+          "rs_0/executed_id3",
+          "rob_0/executed_id3"
+        ]
+      },
+      "riscv_alu_3_alu_p_o": {
+        "ports": [
+          "riscv_alu_3/alu_p_o",
+          "writeback_rename_3/alu_result"
+        ]
+      },
+      "riscv_alu_3_exec_id_o": {
+        "ports": [
+          "riscv_alu_3/exec_id_o",
+          "writeback_rename_3/exec_id_i"
+        ]
+      },
+      "writeback_rename_3_executed_id_o": {
+        "ports": [
+          "writeback_rename_3/executed_id_o",
+          "rs_0/executed_id4",
+          "rob_0/executed_id4"
+        ]
+      },
+      "writeback_rename_0_rename_write_data_o": {
+        "ports": [
+          "writeback_rename_0/rename_write_data_o",
+          "rename_reg_0/i1_data_w",
+          "rob_0/wb_data1"
+        ]
+      },
+      "writeback_rename_1_rename_write_data_o": {
+        "ports": [
+          "writeback_rename_1/rename_write_data_o",
+          "rename_reg_0/i2_data_w",
+          "rob_0/wb_data2"
+        ]
+      },
+      "writeback_rename_2_rename_write_data_o": {
+        "ports": [
+          "writeback_rename_2/rename_write_data_o",
+          "rename_reg_0/i3_data_w",
+          "rob_0/wb_data3"
+        ]
+      },
+      "writeback_rename_3_rename_write_data_o": {
+        "ports": [
+          "writeback_rename_3/rename_write_data_o",
+          "rename_reg_0/i4_data_w",
+          "rob_0/wb_data4"
+        ]
+      },
+      "writeback_rename_0_rename_write_idx_o": {
+        "ports": [
+          "writeback_rename_0/rename_write_idx_o",
+          "rename_reg_0/i1_idx_w"
+        ]
+      },
+      "writeback_rename_1_rename_write_idx_o": {
+        "ports": [
+          "writeback_rename_1/rename_write_idx_o",
+          "rename_reg_0/i2_idx_w"
+        ]
+      },
+      "writeback_rename_2_rename_write_idx_o": {
+        "ports": [
+          "writeback_rename_2/rename_write_idx_o",
+          "rename_reg_0/i3_idx_w"
+        ]
+      },
+      "writeback_rename_3_rename_write_idx_o": {
+        "ports": [
+          "writeback_rename_3/rename_write_idx_o",
+          "rename_reg_0/i4_idx_w"
+        ]
+      },
+      "fetch_0_dispatch_instr1": {
+        "ports": [
+          "fetch_0/dispatch_instr1",
+          "rob_0/arch_destination1"
+        ]
+      },
+      "fetch_0_dispatch_instr2": {
+        "ports": [
+          "fetch_0/dispatch_instr2",
+          "rob_0/arch_destination2"
+        ]
+      },
+      "fetch_0_dispatch_instr3": {
+        "ports": [
+          "fetch_0/dispatch_instr3",
+          "rob_0/arch_destination3"
+        ]
+      },
+      "fetch_0_dispatch_instr4": {
+        "ports": [
+          "fetch_0/dispatch_instr4",
+          "rob_0/arch_destination4"
+        ]
+      },
+      "rob_0_wb_arch_idx1": {
+        "ports": [
+          "rob_0/wb_arch_idx1",
+          "arch_reg_0/i1_idx_w"
+        ]
+      },
+      "rob_0_wb_arch_idx2": {
+        "ports": [
+          "rob_0/wb_arch_idx2",
+          "arch_reg_0/i2_idx_w"
+        ]
+      },
+      "rob_0_wb_arch_idx3": {
+        "ports": [
+          "rob_0/wb_arch_idx3",
+          "arch_reg_0/i3_idx_w"
+        ]
+      },
+      "rob_0_wb_arch_idx4": {
+        "ports": [
+          "rob_0/wb_arch_idx4",
+          "arch_reg_0/i4_idx_w"
+        ]
+      },
+      "rob_0_wb_arch_data1": {
+        "ports": [
+          "rob_0/wb_arch_data1",
+          "arch_reg_0/i1_data_w"
+        ]
+      },
+      "rob_0_wb_arch_data2": {
+        "ports": [
+          "rob_0/wb_arch_data2",
+          "arch_reg_0/i2_data_w"
+        ]
+      },
+      "rob_0_wb_arch_data3": {
+        "ports": [
+          "rob_0/wb_arch_data3",
+          "arch_reg_0/i3_data_w"
+        ]
+      },
+      "rob_0_wb_arch_data4": {
+        "ports": [
+          "rob_0/wb_arch_data4",
+          "arch_reg_0/i4_data_w"
+        ]
+      },
+      "clk_i_0_1": {
+        "ports": [
+          "clk_i_0",
+          "riscv_alu_0/clk_i",
+          "riscv_alu_1/clk_i",
+          "riscv_alu_2/clk_i",
+          "riscv_alu_3/clk_i",
+          "rs_0/clk_i",
+          "arch_reg_0/clk_i",
+          "read_reg_1/clk_i",
+          "read_reg_2/clk_i",
+          "read_reg_3/clk_i",
+          "read_reg_4/clk_i",
+          "writeback_rename_0/clk_i",
+          "writeback_rename_1/clk_i",
+          "writeback_rename_2/clk_i",
+          "writeback_rename_3/clk_i",
+          "program_file_0/clk_i",
+          "fetch_0/clk_i",
+          "rename_reg_0/clk_i",
+          "rob_0/clk_i"
+        ]
+      },
+      "rst_i_0_1": {
+        "ports": [
+          "rst_i_0",
+          "riscv_alu_2/rst_i",
+          "riscv_alu_3/rst_i",
+          "riscv_alu_1/rst_i",
+          "riscv_alu_0/rst_i",
+          "rs_0/rst_i",
+          "arch_reg_0/rst_i",
+          "read_reg_1/rst_i",
+          "read_reg_2/rst_i",
+          "read_reg_3/rst_i",
+          "read_reg_4/rst_i",
+          "writeback_rename_0/rst_i",
+          "writeback_rename_1/rst_i",
+          "writeback_rename_2/rst_i",
+          "writeback_rename_3/rst_i",
+          "program_file_0/rst_i",
+          "fetch_0/rst_i",
+          "rename_reg_0/rst_i",
+          "rob_0/rst_i"
+        ]
+      },
+      "stall_i_0_1": {
+        "ports": [
+          "stall_i_0",
+          "riscv_alu_0/stall_i",
+          "riscv_alu_1/stall_i",
+          "riscv_alu_2/stall_i",
+          "riscv_alu_3/stall_i",
+          "rs_0/stall_i",
+          "arch_reg_0/stall_i",
+          "read_reg_1/stall_i",
+          "read_reg_2/stall_i",
+          "read_reg_3/stall_i",
+          "read_reg_4/stall_i",
+          "writeback_rename_0/stall_i",
+          "writeback_rename_1/stall_i",
+          "writeback_rename_2/stall_i",
+          "writeback_rename_3/stall_i",
+          "program_file_0/stall_i",
+          "fetch_0/stall_i",
+          "rename_reg_0/stall_i",
+          "rob_0/stall"
+        ]
+      },
+      "program_file_0_instr1_o": {
+        "ports": [
+          "program_file_0/instr1_o",
+          "fetch_0/instr1_i"
+        ]
+      },
+      "program_file_0_instr2_o": {
+        "ports": [
+          "program_file_0/instr2_o",
+          "fetch_0/instr2_i"
+        ]
+      },
+      "program_file_0_instr3_o": {
+        "ports": [
+          "program_file_0/instr3_o",
+          "fetch_0/instr3_i"
+        ]
+      },
+      "program_file_0_instr4_o": {
+        "ports": [
+          "program_file_0/instr4_o",
+          "fetch_0/instr4_i"
+        ]
+      },
+      "read_reg_1_read_idx1": {
+        "ports": [
+          "read_reg_1/read_idx1",
+          "rename_reg_0/i2_idx1_r"
+        ]
+      },
+      "read_reg_1_read_idx2": {
+        "ports": [
+          "read_reg_1/read_idx2",
+          "rename_reg_0/i2_idx2_r"
+        ]
+      },
+      "read_reg_2_read_idx1": {
+        "ports": [
+          "read_reg_2/read_idx1",
+          "rename_reg_0/i3_idx1_r"
+        ]
+      },
+      "read_reg_2_read_idx2": {
+        "ports": [
+          "read_reg_2/read_idx2",
+          "rename_reg_0/i3_idx2_r"
+        ]
+      },
+      "read_reg_3_read_idx1": {
+        "ports": [
+          "read_reg_3/read_idx1",
+          "rename_reg_0/i4_idx1_r"
+        ]
+      },
+      "read_reg_3_read_idx2": {
+        "ports": [
+          "read_reg_3/read_idx2",
+          "rename_reg_0/i4_idx2_r"
+        ]
+      },
+      "read_reg_1_readarch_idx1": {
+        "ports": [
+          "read_reg_1/readarch_idx1",
+          "arch_reg_0/i2_idx1_r"
+        ]
+      },
+      "read_reg_1_readarch_idx2": {
+        "ports": [
+          "read_reg_1/readarch_idx2",
+          "arch_reg_0/i2_idx2_r"
+        ]
+      },
+      "read_reg_2_readarch_idx1": {
+        "ports": [
+          "read_reg_2/readarch_idx1",
+          "arch_reg_0/i3_idx1_r"
+        ]
+      },
+      "read_reg_2_readarch_idx2": {
+        "ports": [
+          "read_reg_2/readarch_idx2",
+          "arch_reg_0/i3_idx2_r"
+        ]
+      },
+      "read_reg_3_readarch_idx1": {
+        "ports": [
+          "read_reg_3/readarch_idx1",
+          "arch_reg_0/i4_idx1_r"
+        ]
+      },
+      "read_reg_3_readarch_idx2": {
+        "ports": [
+          "read_reg_3/readarch_idx2",
+          "arch_reg_0/i4_idx2_r"
+        ]
+      },
+      "read_reg_4_read_idx1": {
+        "ports": [
+          "read_reg_4/read_idx1",
+          "rename_reg_0/i1_idx1_r"
+        ]
+      },
+      "read_reg_4_read_idx2": {
+        "ports": [
+          "read_reg_4/read_idx2",
+          "rename_reg_0/i1_idx2_r"
+        ]
+      },
+      "read_reg_4_exec_operand1_o": {
+        "ports": [
+          "read_reg_4/exec_operand1_o",
+          "riscv_alu_0/alu_a_i"
+        ]
+      },
+      "read_reg_4_exec_operand2_o": {
+        "ports": [
+          "read_reg_4/exec_operand2_o",
+          "riscv_alu_0/alu_b_i"
+        ]
+      },
+      "read_reg_4_exec_id_o": {
+        "ports": [
+          "read_reg_4/exec_id_o",
+          "riscv_alu_0/exec_id_i"
+        ]
+      },
+      "read_reg_4_exec_operation_o": {
+        "ports": [
+          "read_reg_4/exec_operation_o",
+          "riscv_alu_0/alu_op_i"
+        ]
+      },
+      "read_reg_4_readarch_idx1": {
+        "ports": [
+          "read_reg_4/readarch_idx1",
+          "arch_reg_0/i1_idx1_r"
+        ]
+      },
+      "read_reg_4_readarch_idx2": {
+        "ports": [
+          "read_reg_4/readarch_idx2",
+          "arch_reg_0/i1_idx2_r"
+        ]
+      }
+    }
+  }
+}
